@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "xg7kmxMQJtZh8h9/dPJZLizjeSZImqF/5YKDPaZ3hctMeea255rgNMakJ+6XYccFWMpI1MEtygvO7ARZtWcBWQ==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ALUNO\\Desktop\\Livros-Api\\Livros-Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ALUNO\\.nuget\\packages\\swashbuckle.aspnetcore\\11.0.1\\swashbuckle.aspnetcore.11.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}
